@@ -24,8 +24,7 @@ enum ProgressSegment: String, CaseIterable {
 struct ProgressRootView: View {
     var onBrowseFigures: () -> Void = {}
 
-    // Screenshot launches open the Practice History segment directly.
-    @State private var segment: ProgressSegment = ScreenshotLaunch.screen == "practiceHistory" ? .practiceHistory : .insights
+    @State private var segment: ProgressSegment = .insights
     @State private var selectedMonth: Date = ProgressRootView.currentMonth
     @State private var didAdjustMonth = false
 
