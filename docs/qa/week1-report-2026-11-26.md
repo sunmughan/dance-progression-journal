@@ -142,7 +142,7 @@ While QA was committing the report above, the design team landed its first file 
 2. Design language: Meta Astryx as reference only, not a code dependency. Semantic tokens named by purpose, frame first layout, cards only for widgets, galleries and settings groups, badges only for counts and enumerated states.
 3. Hard quality rules: no lorem ipsum, no random gradients, no invented features, every element from the roadmap or the admin screen list, sample data consistent from `04_sample_data.md`.
 4. Navigation map: four tabs Journal, Library, Progress, Settings. Journal tab root is Home Dashboard. Library tab root is Video Library with a top segment switching to Figure Library Browse or Drill List. Progress tab root is Journal Insights by Category with a top segment switching to Practice History. Settings tab root is Settings and Local Profile, with a Content Management section leading to Admin Dashboard, the hub for the six admin screens.
-5. Brand status: brand preference is pending from the client, due 2 Dec 2026. A provisional palette is used until she answers: teal as the single accent, neutral greys, one secondary purple used sparingly for the figure library. The accent token is a single swap point.
+5. Brand status: brand preference is pending from the client, due 2 Dec 2026. A provisional palette is used until the client answers: teal as the single accent, neutral greys, one secondary purple used sparingly for the figure library. The accent token is a single swap point.
 
 ### Verification result for the README
 

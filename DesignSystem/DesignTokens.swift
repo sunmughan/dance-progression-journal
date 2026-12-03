@@ -8,8 +8,8 @@ import SwiftUI
 // win and this file is updated to match.
 //
 // Brand status, provisional: the accent below is provisional, taken from
-// the Week 1 presentation. the client picks brand colours by 2 Dec 2026.
-// When she picks, change the accent token values only. No screen layout
+// the Week 1 presentation. The client picks brand colours by 2 Dec 2026.
+// When the client picks, change the accent token values only. No screen layout
 // changes.
 
 enum DesignTokens {

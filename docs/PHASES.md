@@ -1,6 +1,6 @@
 # Dance Progression Journal, phased execution plan
 
-Client: the client. App: native Swift iOS, Phase 1 local data only, no
+App: native Swift iOS, Phase 1 local data only, no
 accounts, no backend. TestFlight delivery 7 Jan 2027. Source of truth
 for scope and dates is the roadmap in the main workspace,
 `dance_progression_journal_roadmap_2026_11_26.md`. This file is the
@@ -48,20 +48,20 @@ of the complete build:
    dropping in the two plist files connects both apps. The app
    configures Firebase only when its plist is present, and runs
    local only without it, so CI stays green with no credentials.
-   Exact unblock steps, in order: (a) the client creates one
+   Exact unblock steps, in order: (a) The client creates one
    Firebase project named Dance Progression Journal and stays
-   project owner; (b) she registers the user iOS app with bundle
+   project owner; (b) the client registers the user iOS app with bundle
    ID com.codeair.danceprogressionjournal and downloads its plist;
-   (c) she registers the admin iOS app with bundle ID
+   (c) the client registers the admin iOS app with bundle ID
    com.codeair.danceprogressionjournal.admin and downloads its
-   plist; (d) she grants Codeair editor access to the project;
+   plist; (d) the client grants Codeair editor access to the project;
    (e) Codeair drops both plist files into the repo targets,
    enables Apple under Authentication, creates the Firestore
    database in production mode, creates the default Storage bucket,
    applies the owner only security rules, and verifies Crashlytics,
    Analytics, sign in and phone to iPad sync in a TestFlight
    build. Video backup stays off by default and the Blaze plan is
-   enabled only after she approves the cost.
+   enabled only after the client approves the cost.
 5. No nonsense, no shortcuts, no excuses. Every phase below is
    still delivered with CI green at each step.
 
@@ -336,7 +336,7 @@ Not done yet, manual or client blocked:
    rules for users/{uid}/ in Firestore and Storage. Until then
    sync and backup stay no ops and the apps work fully offline.
 4. Video backup stays off by default; the Blaze plan cost needs
-   her approval before any video uploads.
+   the client's approval before any video uploads.
 
 ## UI audit, 26 Nov 2026, user order 23:47 IST, hard
 
@@ -461,17 +461,17 @@ walkthrough, final checks, balance payment on delivery. Note 1 Jan
 
 Deliverables:
 
-1. External tester group named Client Testers, the client added by email,
+1. External tester group, the client added by email,
    build submitted for Beta App Review with review notes stating local
    data only, no accounts, no backend, no login, test account not
    needed.
-2. The client installs from TestFlight on her own iPhone, first test pass on
+2. The client installs from TestFlight on the client's own iPhone, first test pass on
    journal and video with feedback by 4 Jan 2027.
 3. Every feedback item logged, fixed, and shipped as a new build with
    a higher build number.
 4. Written sign off from the client, or a list of remaining blockers, by
    7 Jan 2027.
-5. Balance $295 on delivery.
+5. Balance payment on delivery.
 
 Done: nothing yet.
 

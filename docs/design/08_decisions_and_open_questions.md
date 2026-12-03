@@ -3,7 +3,7 @@
 ## Decisions made in this design pass
 
 1. Accent colour is provisional teal #0E7A5F, taken from the Week 1
-   presentation. It is a single token swap when the client gives her brand
+   presentation. It is a single token swap when the client gives the brand
    preference, due 2 Dec 2026. No layout depends on the accent value.
 2. Dances have no colour. A dance is always named in words. This keeps
    the app clean and keeps VoiceOver honest.
@@ -52,13 +52,13 @@
 3. Competition dates, due 16 Dec 2026. Next two competitions with dates,
    locations and checklist items. Blocks real countdown content. The
    screens are built now with the sample event.
-4. Difficulty values. Is Beginner, Intermediate, Advanced right, or does
-   the client use Bronze, Silver, Gold, Gold Star for drills too? Default in
+4. Difficulty values. Is Beginner, Intermediate, Advanced right, or does the client
+   use Bronze, Silver, Gold, Gold Star for drills too? Default in
    this spec is Beginner, Intermediate, Advanced.
 5. Admin access. In Phase 1 the admin screens sit behind Settings with no
    gate, because there is no account. Does the client want any local gate, such
    as a simple passcode, on Content Management? Default in this spec is
-   no gate. A gate is a small addition if she asks for it.
+   no gate. A gate is a small addition if the client asks for it.
 6. Library and Progress tab segments. The segment approach keeps four
    tabs with no extra root screen. Does the client prefer separate tab items or
    the segment? Default in this spec is the segment.

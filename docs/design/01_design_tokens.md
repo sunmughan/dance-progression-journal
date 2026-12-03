@@ -6,7 +6,7 @@ this file and `DesignTokens.swift`.
 
 Provisional palette note: brand preference is pending from the client, due 2 Dec
 2026. The accent below is provisional, taken from the Week 1 presentation.
-When The client picks brand colours, change the accent token values only.
+When the client picks brand colours, change the accent token values only.
 
 ## Colour, light mode
 

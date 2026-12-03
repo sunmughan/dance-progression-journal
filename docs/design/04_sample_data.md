@@ -100,7 +100,7 @@ Paperwork.
 ## Figures, pending the client NDCA list
 
 Every figure row in the library carries the note "Pending the client NDCA
-list" until The client supplies the official list, due 9 Dec 2026. Names below
+list" until the client supplies the official list, due 9 Dec 2026. Names below
 are standard syllabus figures shown only to demonstrate layout. They are
 replaced by the client list when it arrives.
 

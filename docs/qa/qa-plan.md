@@ -1,6 +1,5 @@
 # Dance Progression Journal QA Plan
 
-Client: the client
 App: Dance Progression Journal, iOS only, Phase 1
 Source of truth: the roadmap file `dance_progression_journal_roadmap_2026_11_26.md`, sections 1 to 16
 QA role: independent verification of design and engineering deliveries against the roadmap
@@ -248,8 +247,8 @@ The 6 admin screens are authorised scope in addition to the 20 screens above. QA
 7. No crash in TestFlight crash reports for 3 days of client use.
 8. App launches in under 3 seconds on iPhone 13 and newer.
 9. No login screen, no account prompt, no network error on launch.
-10. the client confirms in writing that journal, video, progression, search and filter meet her expectation.
-11. Final build is installed from TestFlight and verified by the client on her own iPhone.
+10. The client confirms in writing that journal, video, progression, search and filter meet the client's expectation.
+11. Final build is installed from TestFlight and verified by the client on the client's own iPhone.
 
 ## 7. Honesty rules checks
 

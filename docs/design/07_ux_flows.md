@@ -53,7 +53,7 @@ Edge cases:
 
 ## Flow 2: Add a drill
 
-Goal: The dancer saves a drill she wants to practise again, then logs its first
+Goal: The dancer saves a drill to practise again, then logs its first
 use.
 
 Steps:
@@ -136,7 +136,7 @@ Edge cases:
 
 ## Flow 4: Check the competition countdown
 
-Goal: The dancer checks how long until the next competition and reviews her
+Goal: The dancer checks how long until the next competition and reviews the
 preparation.
 
 Steps:
@@ -164,7 +164,7 @@ Edge cases:
   "Completed".
 - Registration deadline passes with status still Interested: the
   deadline label turns `warning` and reads "Registration deadline passed".
-  The status is not changed automatically. The client changes it.
+  The status is not changed automatically. The dancer changes it.
 - Checklist item with no due date: allowed. The row shows no due label.
 - Competition deleted: the countdown card disappears from Home. If it
   was the only competition, the Home empty card appears.
@@ -177,7 +177,7 @@ Edge cases:
 
 ## Flow 5: Track a figure
 
-Goal: The dancer practises a figure, logs the session, and checks her totals.
+Goal: The dancer practises a figure, logs the session, and checks the totals.
 
 Steps:
 

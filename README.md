@@ -1,6 +1,6 @@
 # Dance Progression Journal
 
-Native Swift iOS app for client the client. Phase 1, local data only,
+Native Swift iOS app. Phase 1, local data only,
 no accounts, no backend. TestFlight delivery 7 Jan 2027.
 
 ## Layout

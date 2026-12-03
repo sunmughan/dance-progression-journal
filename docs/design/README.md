@@ -1,6 +1,6 @@
 # Dance Progression Journal: Design System and Screen Specs
 
-Client: the client. App: Dance Progression Journal, iOS only, Phase 1.
+App: Dance Progression Journal, iOS only, Phase 1.
 Build: native Swift, SwiftUI, SwiftData, local first. TestFlight delivery 7 Jan 2027.
 
 ## What this folder holds
@@ -61,11 +61,11 @@ dependency. The native build stays SwiftUI. What is borrowed from Astryx:
 
 ## Brand status
 
-Brand preference is pending from the client, due 2 Dec 2026. Until she answers,
+Brand preference is pending from the client, due 2 Dec 2026. Until the client answers,
 the system uses the provisional palette in `01_design_tokens.md`, taken from
 the Week 1 presentation: teal as the single accent, neutral greys, one
 secondary purple used sparingly for the figure library. The accent token is
-a single swap point. When The client picks brand colours, change the accent token
+a single swap point. When the client picks brand colours, change the accent token
 values only. No screen layout changes.
 
 ## How to use these specs

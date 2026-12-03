@@ -38,7 +38,7 @@ States:
 - Loading state: none. Everything is local.
 
 Navigation: Comes from app launch on first run only. Continue or Skip
-goes to Home Dashboard. Skip keeps the default profile: name "Alex" is not
+goes to Home Dashboard. Skip keeps the default profile: no name is
 assumed. Skip leaves the name blank and selects all five dances. The
 profile can be completed later in Settings.
 

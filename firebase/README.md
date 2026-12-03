@@ -83,5 +83,4 @@ Apple ID email plus iPhone model and iOS version, Apple Developer
 enrolment due 30 Nov 2026, brand preference due 2 Dec, NDCA figure
 list plus sample videos due 9 Dec, Instagram handle due 10 Dec,
 next 2 competition dates due 16 Dec, TestFlight install by
-2 Jan 2027, first feedback by 4 Jan, written sign off and balance
-$295 by 7 Jan 2027.
+2 Jan 2027, first feedback by 4 Jan, written sign off by 7 Jan 2027.
