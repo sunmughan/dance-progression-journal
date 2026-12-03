@@ -30,3 +30,11 @@ in the main workspace, and the docs in `docs/design/` here.
 See BUILD-NOTES.md. Short version: open the project in Xcode 26.1 on
 a Mac, select an iPhone simulator, build. This Linux VM cannot compile
 or run the app.
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
